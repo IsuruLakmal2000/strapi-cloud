@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_list_items",
+  "info": {
+    "displayName": "List Item",
+    "description": "Component for displaying list items in the \"Key Features List\" section, defined in src/app/page.tsx"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_step_cards",
+  "info": {
+    "displayName": "Step Card",
+    "description": "Component for displaying steps in the \"How It Works\" section, defined in src/app/page.tsx"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "iconName": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
